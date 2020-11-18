@@ -4,7 +4,7 @@
 2. Put in your project(s)
 3. Have fun
 
-**Exemple : **
+**Exemple :**
 
 ```java
 import java.io.IOException;
