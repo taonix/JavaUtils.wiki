@@ -1,10 +1,10 @@
-**Speed how to use !**
+# **Speed how to use !**
 
 1. Get JavaUtils.java
-2. Put in your projects (if you want in package called Utils/Libs...)
+2. Put in your project(s)
 3. Have fun
 
-Exemple : 
+**Exemple : **
 
 ```java
 import java.io.IOException;
