@@ -1,8 +1,8 @@
-Speed how to use !
+**Speed how to use !**
 
-1 - Get JavaUtils.java
-2 - Put in your projects (if you want in package called Utils/Libs...)
-3 - Have fun
+1. Get JavaUtils.java
+2. Put in your projects (if you want in package called Utils/Libs...)
+3. Have fun
 
 Exemple : 
 
