@@ -5,6 +5,7 @@
 **Summary :**
 
  - 1 : How to use
+ - 2 : List of functions
 
 .
 ## 1 | How to use
